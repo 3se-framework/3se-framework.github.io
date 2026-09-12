@@ -42,14 +42,18 @@ Engineers are micromanaged instead of trusted.
 
 At the heart of 3SE lies the **3SE Tetrahedron** — a conceptual model that structures the engineering problem space into four interconnected domains:
 
-| Domain | Description |
-|--------|-------------|
-| **Business** | Business Management defines what is worth engineering from a commercial perspective, balancing investment against expected return across the full lifecycle. |
-| **Engineering** | Engineering Management is the translation layer between commercial intent and physical reality. It owns technical feasibility and capability.  |
-| **Asset** | Asset Management takes care about physical and digital assets, their properties and lifecycle. It owns the organizational infrastructure that ensures consistent, repeatable, and compliant output. |
-| **Project** | Project Management orchestrates the sequence of work, manages dependencies, and ensures that the deliverables reach the stakeholders within the agreed timeframe. |
+| Domain          | Description                                                                                                                                                                                         |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Business**    | Business Management defines what is worth engineering from a commercial perspective, balancing investment against expected return across the full lifecycle.                                        |
+| **Engineering** | Engineering Management is the translation layer between commercial intent and physical reality. It owns technical feasibility and capability.                                                       |
+| **Asset**       | Asset Management takes care about physical and digital assets, their properties and lifecycle. It owns the organizational infrastructure that ensures consistent, repeatable, and compliant output. |
+| **Project**     | Project Management orchestrates the sequence of work, manages dependencies, and ensures that the deliverables reach the stakeholders within the agreed timeframe.                                   |
 
 These **four domains** are linked by **six trade-offs** — the axes of tension that every engineering team must navigate — all converging toward a single **feasible design space**: the solution that is technically sound, safe, secure, and viable.
+
+> **A note on "domains."**
+> The tetrahedron's four domains are management perspectives, not the ontology's engineering domains.
+> Business, Asset, and Project engineering map directly onto their same-named domain here; the ontology's other engineering domains — Requirements, System, Risk, Verification/Validation/Acceptance, Variability/Configuration, Knowledge and Processes engineering — all fall under this tetrahedron's single Engineering domain.
 
 The tetrahedron is not a process. It is a thinking tool — a map for reasoning about complexity before committing to solutions.
 
