@@ -79,9 +79,9 @@ Eight roles sit across the tetrahedron's six trade-offs, each drawing out engine
 ### An Engineering Language
 A structured language for expressing engineering artefacts consistently — from requirements to hazard analyses, from threat models to architecture decisions.
 
-### An Engineering Tool
-3SE's language is brought to life in **JARVIS4SE**, an open engineering tool that operationalises the framework.
-Explore it here: [regis-casteran.gitbook.io/jarvis4se](https://regis-casteran.gitbook.io/jarvis4se/)
+### An Engineering Toolchain
+The 3SE method put to work: agent skills ask the questions, an MCP server records the answers in one model, and the ontology keeps them consistent.
+Explore it here: [www.3se.info/3se-toolchain](https://www.3se.info/3se-toolchain/)
 
 ### A Maturity Model
 A six-stage roadmap — from ad hoc to knowledge-based engineering — mapping the business gains at each level and the cost of staying behind. 
